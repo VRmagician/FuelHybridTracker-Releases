@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.3.0",
-  "versionCode": 5,
+  "latestVersion": "1.3.1",
+  "versionCode": 6,
   "downloadUrl": "https://github.com/VRmagician/FuelHybridTracker-Releases/releases/latest",
-  "changelog": "• แยกหน้า เกี่ยวกับแอป & คู่มือ เป็น 3 แท็บสั้น (เกี่ยวกับ | เครดิต/โดเนต | คู่มือ) เห็นเครดิตและ PromptPay QR ได้ทันทีไม่ต้องเลื่อนหา\n• เพิ่มปุ่มตรวจหาอัปเดต (Read-Only จาก GitHub Releases)\n• รองรับการส่งยอดเปิดดู QR โดเนตแบบไม่ระบุตัวตนผ่าน Cloudflare Worker (ไม่ฝัง Bot Token ใน APK)\n• รวมครบทุกฟีเจอร์: ICE/HEV/PHEV/LPG/NGV, OCR สแกนบิลออฟไลน์ + แถบเตือนตรวจสอบ, Excel (.xlsx) 4 ชีต และระบบแจ้งเตือนดูแลรถ"
+  "changelog": "• เปิดใช้งานระบบนับยอดกดเปิดดู QR โดเนตผ่าน Cloudflare Worker ส่งแจ้งเตือนเข้า Telegram อย่างปลอดภัย (ไม่ฝัง Bot Token ใน APK)\n• ทดสอบระบบ Auto-Release ผ่าน GitHub Actions (Private → Public Releases)\n• รวมครบทุกฟีเจอร์: ICE/HEV/PHEV/LPG/NGV, OCR สแกนบิลออฟไลน์ + แถบเตือนตรวจสอบ, Excel (.xlsx) 4 ชีต, ระบบแจ้งเตือนดูแลรถ และหน้า เกี่ยวกับ/เครดิต/คู่มือ 3 แท็บ"
 }
